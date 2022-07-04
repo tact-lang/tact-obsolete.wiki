@@ -1,7 +1,5 @@
 Following the original announcement of [Tact](https://tact-lang.org) in May, we want to keep you updated about our progress. While Tact remains in its infancy, we find it most helpful to share what's on our minds and collect early feedback to ensure we build a language that solves the problems of TON developers in the best way possible.
 
-~~Our *current objective* is to build a prototype of a Tact-based actor implementation framework, and we have directed our efforts toward it. It is imperative that actors in a native, high-level TON language should not be an afterthought.~~
-
 Our objective is to build a prototype of a compiler capable of coding TON contracts as actors with richly typed interfaces. In the last month we have built a number of building blocks that get us closer to that goal, such as unions and interfaces. We have also introduced the first bits of the standard library. Let’s talk about these in detail. 
 
 # Unions
